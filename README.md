@@ -1,11 +1,9 @@
 # Kit Unlock Page
 
-Two-page kit landing page: Page 1 asks for the X post link with a Follow button and Continue; Page 2 shows an Unlock button that opens your website directly.
+Landing page with an optional Follow step and an Unlock button that opens the owner's website directly.
 
-## Customize
+Live: https://2001riki.github.io/kit-unlock-page/
 
-Open the page, tap **Customize**, and change the website link, brand, title, button text, follow link, and color. The preview updates live. Use **Download index.html** in the panel to get a standalone file with your settings baked in, then replace `index.html` in this repo with it.
+## Admin only
 
-## Deploy
-
-GitHub Pages: repo **Settings → Pages → Build and deployment → Deploy from a branch → main / (root)**.
+The public page has no customize button or link-change option. Only the repository owner (2001riki) can change the page: edit the `cfg` values at the top of the script in `index.html` (brand, title, follow link, website link, accent color) and commit. GitHub Pages redeploys automatically from `main`.
