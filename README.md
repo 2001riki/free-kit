@@ -2,7 +2,7 @@
 
 Landing page with an optional Follow step and an Unlock button that opens the owner's website directly.
 
-Live: https://2001riki.github.io/kit-unlock-page/
+Live: https://2001riki.github.io/free-kit/
 
 ## Admin only
 
