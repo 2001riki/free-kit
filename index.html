@@ -307,7 +307,7 @@
   <body>
     <div id="kit-root"></div>
 
-    <button class="cz-fab" id="cz-open" type="button" aria-haspopup="dialog">
+    <button class="cz-fab" id="cz-open" type="button" aria-haspopup="dialog" style="display:none">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
       Customize
     </button>
@@ -632,6 +632,12 @@
 
         render();
       })();
+    </script>
+    <script>
+      // Customize button is owner-only: open the page with ?customize=1 to show it.
+      if (new URLSearchParams(location.search).get("customize") === "1") {
+        document.getElementById("cz-open").style.display = "";
+      }
     </script>
   </body>
 </html>
