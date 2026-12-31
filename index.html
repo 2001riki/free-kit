@@ -191,6 +191,8 @@
         font-family: inherit; font-size: 15px; font-weight: 700;
         cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,.5);
       }
+      .cz-fab { display: none !important; }
+      body.cz-on .cz-fab { display: inline-flex !important; }
       .cz-fab svg { width: 17px; height: 17px; }
       .cz-fab:hover { background: #23272c; }
       .cz-scrim {
@@ -470,9 +472,7 @@
             '<a class="kit-btn kit-btn-unlock" href="' + esc(normUrl(c.websiteLink)) + '">' +
             ICON_LOCK + esc(c.unlockText.trim() || "Unlock") + ICON_ARROW + "</a></div></div>";
 
-          var note = host
-            ? '<p class="kit-note">Tap Unlock and <b>' + esc(host) + '</b> opens directly — no sign-up, no waiting.</p>'
-            : "";
+          var note = "";
 
           return (
             '<div class="kit-bg" aria-hidden="true"></div>' +
@@ -636,7 +636,7 @@
     <script>
       // Customize button is owner-only: open the page with ?customize=1 to show it.
       if (new URLSearchParams(location.search).get("customize") === "1") {
-        document.getElementById("cz-open").style.display = "";
+        document.body.classList.add("cz-on");
       }
     </script>
   </body>
